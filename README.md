@@ -39,8 +39,7 @@ A Flutter-based riddle game where players solve "I am..." riddles under time pre
 
 ## 📋 Prerequisites
 
-- Flutter SDK (>=3.0.0)
-- Dart SDK
+- Flutter SDK 3.50 or newer (tested with 3.50.4)
 - Firebase project
 - AdMob account
 - Android Studio / Xcode
@@ -52,6 +51,10 @@ A Flutter-based riddle game where players solve "I am..." riddles under time pre
 ```bash
 git clone <repository-url>
 cd tbx-iam
+
+# First time only: the Android and iOS folders are not in this repository
+flutter create --platforms=android,ios .
+
 flutter pub get
 ```
 
